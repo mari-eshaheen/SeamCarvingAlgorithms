@@ -1,0 +1,54 @@
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZGraphTools.dll
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZGraphTools.pdb
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZedGraph.dll
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ResolveAssemblyReference.cache
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.ZGraphForm.resources
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\GenerateResource.read.1.tlog
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\GenerateResource.write.1.tlog
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.dll
+F:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.pdb
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZGraphTools.dll
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZGraphTools.pdb
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZedGraph.dll
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.csprojResolveAssemblyReference.cache
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.ZGraphForm.resources
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.csproj.GenerateResource.Cache
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.dll
+E:\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.pdb
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZGraphTools.dll
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZGraphTools.pdb
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\bin\Debug\ZedGraph.dll
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.csprojResolveAssemblyReference.cache
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.ZGraphForm.resources
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.csproj.GenerateResource.Cache
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.dll
+E:\SkyDrive\PhD RESEARCH\CODES\PalmRecognitionEnvironment\ZGraphTools\obj\Debug\ZGraphTools.pdb
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\bin\Debug\ZGraphTools.dll
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\bin\Debug\ZGraphTools.pdb
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\obj\Debug\ZGraphTools.csproj.AssemblyReference.cache
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\obj\Debug\ZGraphTools.ZGraphForm.resources
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\obj\Debug\ZGraphTools.csproj.GenerateResource.cache
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\obj\Debug\ZGraphTools.csproj.CoreCompileInputs.cache
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\obj\Debug\ZGraphTo.CC0A3DEA.Up2Date
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\obj\Debug\ZGraphTools.dll
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] ImageFilters Project\[2] IMAGE FILTERS\[TEMPLATE] ImageFilters\ZGraphTools\obj\Debug\ZGraphTools.pdb
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\bin\Debug\ZGraphTools.dll
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\bin\Debug\ZGraphTools.pdb
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.csproj.AssemblyReference.cache
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.ZGraphForm.resources
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.csproj.GenerateResource.cache
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.csproj.CoreCompileInputs.cache
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTo.CC0A3DEA.Up2Date
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.dll
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.pdb
+D:\2025\2nd term\FCIS\Algo\Project\[ALG] SeamCarving Project\[TEMPLATE] SeamCarving\ZGraphTools\bin\Debug\ZedGraph.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\bin\Debug\ZGraphTools.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\bin\Debug\ZGraphTools.pdb
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\bin\Debug\ZedGraph.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.csproj.AssemblyReference.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.ZGraphForm.resources
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.csproj.GenerateResource.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.csproj.CoreCompileInputs.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTo.CC0A3DEA.Up2Date
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.pdb

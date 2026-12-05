@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2026\\1st Term\\Fcis\\Algo\\Project\\[1] Content-Aware Image Resizing (Seam Carving)\\[TEMPLATE] SeamCarving\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-2222-3333-4444-555555555555}|SeamCarving\\SeamCarving.csproj|d:\\2026\\1st term\\fcis\\algo\\project\\[1] content-aware image resizing (seam carving)\\[template] seamcarving\\seamcarving\\seamcarvingalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-2222-3333-4444-555555555555}|SeamCarving\\SeamCarving.csproj|solutionrelative:seamcarving\\seamcarvingalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-2222-3333-4444-555555555555}|SeamCarving\\SeamCarving.csproj|d:\\2026\\1st term\\fcis\\algo\\project\\[1] content-aware image resizing (seam carving)\\[template] seamcarving\\seamcarving\\imageoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-2222-3333-4444-555555555555}|SeamCarving\\SeamCarving.csproj|solutionrelative:seamcarving\\imageoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeamCarvingAlgorithms.cs",
+              "DocumentMoniker": "D:\\2026\\1st Term\\Fcis\\Algo\\Project\\[1] Content-Aware Image Resizing (Seam Carving)\\[TEMPLATE] SeamCarving\\SeamCarving\\SeamCarvingAlgorithms.cs",
+              "RelativeDocumentMoniker": "SeamCarving\\SeamCarvingAlgorithms.cs",
+              "ToolTip": "D:\\2026\\1st Term\\Fcis\\Algo\\Project\\[1] Content-Aware Image Resizing (Seam Carving)\\[TEMPLATE] SeamCarving\\SeamCarving\\SeamCarvingAlgorithms.cs",
+              "RelativeToolTip": "SeamCarving\\SeamCarvingAlgorithms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T12:28:18.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImageOperations.cs",
+              "DocumentMoniker": "D:\\2026\\1st Term\\Fcis\\Algo\\Project\\[1] Content-Aware Image Resizing (Seam Carving)\\[TEMPLATE] SeamCarving\\SeamCarving\\ImageOperations.cs",
+              "RelativeDocumentMoniker": "SeamCarving\\ImageOperations.cs",
+              "ToolTip": "D:\\2026\\1st Term\\Fcis\\Algo\\Project\\[1] Content-Aware Image Resizing (Seam Carving)\\[TEMPLATE] SeamCarving\\SeamCarving\\ImageOperations.cs",
+              "RelativeToolTip": "SeamCarving\\ImageOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T12:28:00.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
