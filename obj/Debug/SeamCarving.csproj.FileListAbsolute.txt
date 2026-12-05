@@ -1,0 +1,13 @@
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Debug\SeamCarving.exe
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Debug\SeamCarving.pdb
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Debug\ZedGraph.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Debug\ZGraphTools.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Debug\ZGraphTools.pdb
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarving.csproj.AssemblyReference.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarving.MainForm.resources
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarving.Properties.Resources.resources
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarving.csproj.GenerateResource.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarving.csproj.CoreCompileInputs.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarv.9A469F3E.Up2Date
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarving.exe
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Debug\SeamCarving.pdb

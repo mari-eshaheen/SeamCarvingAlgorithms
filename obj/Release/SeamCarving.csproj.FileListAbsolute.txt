@@ -1,0 +1,13 @@
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Release\SeamCarving.exe
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Release\SeamCarving.pdb
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Release\ZedGraph.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Release\ZGraphTools.dll
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\bin\Release\ZGraphTools.pdb
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarving.csproj.AssemblyReference.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarving.MainForm.resources
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarving.Properties.Resources.resources
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarving.csproj.GenerateResource.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarving.csproj.CoreCompileInputs.cache
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarv.9A469F3E.Up2Date
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarving.exe
+D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\SeamCarving\obj\Release\SeamCarving.pdb
