@@ -52,3 +52,13 @@ D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carvin
 D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTo.CC0A3DEA.Up2Date
 D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.dll
 D:\2026\1st Term\Fcis\Algo\Project\[1] Content-Aware Image Resizing (Seam Carving)\[TEMPLATE] SeamCarving\ZGraphTools\obj\Debug\ZGraphTools.pdb
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\bin\Debug\ZGraphTools.dll
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\bin\Debug\ZGraphTools.pdb
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\bin\Debug\ZedGraph.dll
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\obj\Debug\ZGraphTools.csproj.AssemblyReference.cache
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\obj\Debug\ZGraphTools.ZGraphForm.resources
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\obj\Debug\ZGraphTools.csproj.GenerateResource.cache
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\obj\Debug\ZGraphTools.csproj.CoreCompileInputs.cache
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\obj\Debug\ZGraphTo.CC0A3DEA.Up2Date
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\obj\Debug\ZGraphTools.dll
+C:\Users\yehia\Desktop\Algorithms\SeamCarvingAlgorithms\ZGraphTools\obj\Debug\ZGraphTools.pdb

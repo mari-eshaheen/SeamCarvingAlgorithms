@@ -51,6 +51,8 @@
     <Compile Include="RGBPixel.cs" />
     <Compile Include="ImageOperations.cs" />
     <Compile Include="SeamCarvingAlgorithms.cs" />
+    <Compile Include="SeamCarvingBonus.cs" />
+    <Compile Include="MainFormBonus.cs" />
     <Compile Include="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>

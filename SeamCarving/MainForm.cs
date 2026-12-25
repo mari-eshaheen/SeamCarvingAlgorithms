@@ -14,6 +14,7 @@ namespace SeamCarving
         public MainForm()
         {
             InitializeComponent();
+            AddBonusButtons();
         }
 
         private void btnOpen_Click(object sender, EventArgs e)
