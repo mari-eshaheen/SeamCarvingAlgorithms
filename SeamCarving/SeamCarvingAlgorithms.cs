@@ -43,15 +43,110 @@ namespace SeamCarving
         // 2. Find minimum vertical seam using Dynamic Programming (returns column index per row, length = Height)
         public static int[] FindVerticalSeam_DP(double[,] energyMatrix)
         {
-            // Write your code here
-            throw new NotImplementedException();
+            int height = energyMatrix.GetLength(0);
+            int width = energyMatrix.GetLength(1);
+
+            double[,] costGrid = new double[height, width];
+            int[,] parent = new int[height, width];
+
+            // Base case: first row
+            for (int x = 0; x < width; x++)
+            {
+                costGrid[0, x] = energyMatrix[0, x];
+                parent[0, x] = -7;   // no parent (required by your spec)
+            }
+
+            // Fill the remaining rows
+            for (int y = 1; y < height; y++)
+            {
+                for (int x = 0; x < width; x++)
+                {
+                    // Check x - 1, then x, then x + 1
+                    int bestX = (x > 0) ? x - 1 : x;
+
+                    for (int prevX = bestX + 1; prevX <= x + 1 && prevX < width; prevX++)
+                    {
+                        if (costGrid[y - 1, prevX] < costGrid[y - 1, bestX])
+                            bestX = prevX;
+                    }
+
+                    costGrid[y, x] = energyMatrix[y, x] + costGrid[y - 1, bestX];
+                    parent[y, x] = bestX;
+                }
+            }
+
+            // Smallest total in the last row
+            int minX = 0;
+            for (int x = 1; x < width; x++)
+            {
+                if (costGrid[height - 1, x] < costGrid[height - 1, minX])
+                    minX = x;
+            }
+
+            // Backtrack
+            int[] seam = new int[height];
+            seam[height - 1] = minX;
+            for (int y = height - 1; y > 0; y--)
+                seam[y - 1] = parent[y, seam[y]];
+
+            return seam;
         }
 
         // 3. Find minimum vertical seam using DAG Shortest Path (returns column index per row, length = Height)
         public static int[] FindVerticalSeam_DAG(double[,] energyMatrix)
         {
-            // Write your code here
-            throw new NotImplementedException();
+            int height = energyMatrix.GetLength(0);
+            int width = energyMatrix.GetLength(1);
+
+            double[,] distTo = new double[height, width];
+            int[,] prevColMap = new int[height, width];
+
+            // Initialize: row 0 costs its own energy, the rest are infinity
+            for (int y = 0; y < height; y++)
+            {
+                for (int x = 0; x < width; x++)
+                {
+                    distTo[y, x] = (y == 0) ? energyMatrix[0, x] : double.PositiveInfinity;
+                    if (y == 0)
+                        prevColMap[y, x] = -7;   // no parent (required by your spec)
+                }
+            }
+
+            // Rows in order are already a topological order
+            for (int y = 0; y < height - 1; y++)
+            {
+                for (int x = 0; x < width; x++)
+                {
+                    for (int nextX = x - 1; nextX <= x + 1; nextX++)
+                    {
+                        if (nextX < 0 || nextX >= width)
+                            continue;
+
+                        double newDist = distTo[y, x] + energyMatrix[y + 1, nextX];
+                        if (newDist < distTo[y + 1, nextX])   // strict < keeps the leftmost parent
+                        {
+                            distTo[y + 1, nextX] = newDist;
+                            prevColMap[y + 1, nextX] = x;
+                        }
+                    }
+                }
+            }
+
+            // Find the cheapest end point in the last row
+            int minX = 0;
+            for (int x = 1; x < width; x++)
+            {
+                if (distTo[height - 1, x] < distTo[height - 1, minX])
+                    minX = x;
+            }
+
+            // Trace back to the top
+            int[] seam = new int[height];
+            seam[height - 1] = minX;
+            for (int y = height - 1; y > 0; y--)
+                seam[y - 1] = prevColMap[y, seam[y]];
+
+            return seam;
         }
 
         // 4. Find minimum horizontal seam using Dynamic Programming (returns row index per column, length = Width)
